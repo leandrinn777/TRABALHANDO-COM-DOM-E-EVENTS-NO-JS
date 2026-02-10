@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-box">
+        <h2>Login</h2>
+
+        <!-- Dropdown -->
+        <select id="cargo">
+            <option value="">Selecione o cargo</option>
+            <option value="vendas">vendedor</option>
+            <option value="estoquista">Estoquista</option>
+            <option value="administrativo">Administrativo</option>
+        </select>
+
+        <!-- Senha -->
+        <input type="password" id="senha" placeholder="Senha">
+
+        <!-- Mensagem -->
+        <p id="pMensagem"></p>
+
+        <!-- Botão -->
+        <button onclick="trocaPaginas()">Entrar</button>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
